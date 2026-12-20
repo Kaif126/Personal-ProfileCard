@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100E">
+    <meta name="description" content="The developer profile of Mohd Kaif, Full Stack Developer.">
+    <title>Mohd Kaif — Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to profile</a>
+    <header class="site-header">
+        <a class="wordmark" href="#main">MOHD KAIF <span>/ PROFILE</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true">
+            <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                    d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <span class="theme-label">Light appearance</span>
+        </button>
+    </header>
+
+    <main id="main" class="portfolio-layout">
+        <section class="profile-card" aria-labelledby="profile-name">
+            <aside class="profile-panel">
+                <p class="eyebrow">FULL STACK DEVELOPER <span class="eyebrow-rule"></span></p>
+                <h1 id="profile-name">Mohd<br>Kaif<span>.</span></h1>
+                <p class="role">Full Stack Developer</p>
+                <p class="availability">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open to opportunities
+                </p>
+
+                <section class="about" aria-labelledby="about-heading">
+                    <h2 id="about-heading">About me</h2>
+                    <p>I am a Full Stack Developer interested in building useful, responsive web applications and
+                        exploring AI technologies.</p>
+                </section>
+
+                <section class="core-skills" aria-labelledby="core-skills-heading">
+                    <h2 id="core-skills-heading">Core skills</h2>
+                    <ul class="skill-list">
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                    </ul>
+                </section>
+                <p class="profile-footnote">BUILDING WITH PURPOSE</p>
+            </aside>
+
+            <section class="navigation-panel" aria-labelledby="explore-heading">
+                <div class="navigation-intro">
+                    <p class="eyebrow">PORTFOLIO INDEX <span>01 — 04</span></p>
+                    <h2 id="explore-heading">Explore my work<span>.</span></h2>
+                    <p>Selected details, tools and ways to connect.</p>
+                </div>
+
+                <nav class="section-navigation" aria-label="Portfolio sections">
+                    <button class="section-link" type="button" data-drawer-section="projects" aria-haspopup="dialog"
+                        aria-controls="detail-drawer">
+                        <span class="section-number">01</span>
+                        <span class="section-name">Selected Projects</span>
+                        <span class="section-description">Chudi marketplace</span>
+                        <span class="section-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="section-link" type="button" data-drawer-section="toolkit" aria-haspopup="dialog"
+                        aria-controls="detail-drawer">
+                        <span class="section-number">02</span>
+                        <span class="section-name">Technical Toolkit</span>
+                        <span class="section-description">Frontend &amp; backend</span>
+                        <span class="section-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="section-link" type="button" data-drawer-section="learning" aria-haspopup="dialog"
+                        aria-controls="detail-drawer">
+                        <span class="section-number">03</span>
+                        <span class="section-name">Experience &amp; Learning</span>
+                        <span class="section-description">Focus and interests</span>
+                        <span class="section-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <button class="section-link" type="button" data-drawer-section="contact" aria-haspopup="dialog"
+                        aria-controls="detail-drawer">
+                        <span class="section-number">04</span>
+                        <span class="section-name">Contact &amp; Social Links</span>
+                        <span class="section-description">Find me online</span>
+                        <span class="section-arrow" aria-hidden="true">↗</span>
+                    </button>
+                </nav>
+
+                <footer class="navigation-footer">
+                    <span>MOHD KAIF</span>
+                    <span>ALWAYS LEARNING</span>
+                </footer>
+            </section>
+        </section>
+    </main>
+
+    <div class="drawer-backdrop" hidden></div>
+    <aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"
+        aria-hidden="true" inert>
+        <div class="drawer-header">
+            <p class="eyebrow drawer-kicker">PROFILE DETAILS</p>
+            <button class="drawer-close" type="button" aria-label="Close details panel">
+                <span aria-hidden="true">×</span>
+            </button>
+        </div>
+
+        <div class="drawer-scroll">
+            <section class="drawer-content" data-drawer-content="projects" aria-labelledby="projects-title" hidden>
+                <p class="drawer-index">01 / SELECTED WORK</p>
+                <h2 id="projects-title">Selected Projects</h2>
+                <article class="project-card">
+                    <div class="project-meta">
+                        <span>MARKETPLACE</span>
+                        <span>FEATURED PROJECT</span>
+                    </div>
+                    <h3>Chudi</h3>
+                    <p>Chudi is a multi-vendor bangle marketplace where sellers can manage products and orders. It
+                        brings independent sellers and shoppers together to make discovering unique bangles easier.</p>
+                    <h4>Highlights</h4>
+                    <ul class="detail-list">
+                        <li>Multi-vendor marketplace structure</li>
+                        <li>Seller product management</li>
+                        <li>Order management for sellers</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="drawer-content" data-drawer-content="toolkit" aria-labelledby="toolkit-title" hidden>
+                <p class="drawer-index">02 / TECHNOLOGIES</p>
+                <h2 id="toolkit-title">Technical Toolkit</h2>
+                <div class="technology-group">
+                    <h3>Frontend</h3>
+                    <ul class="technology-list">
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                    </ul>
+                </div>
+                <div class="technology-group">
+                    <h3>Backend</h3>
+                    <ul class="technology-list">
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="drawer-content" data-drawer-content="learning" aria-labelledby="learning-title" hidden>
+                <p class="drawer-index">03 / CONTINUOUS GROWTH</p>
+                <h2 id="learning-title">Experience &amp; Learning</h2>
+                <article class="text-card">
+                    <span class="card-marker" aria-hidden="true">01</span>
+                    <h3>Full stack development</h3>
+                    <p>I’m interested in building useful, responsive web applications and growing my skills across
+                        frontend and backend development.</p>
+                </article>
+                <article class="text-card">
+                    <span class="card-marker" aria-hidden="true">02</span>
+                    <h3>Exploring AI</h3>
+                    <p>I’m exploring AI technologies and how they can support thoughtful, practical digital experiences.
+                    </p>
+                </article>
+            </section>
+
+            <section class="drawer-content" data-drawer-content="contact" aria-labelledby="contact-title" hidden>
+                <p class="drawer-index">04 / GET IN TOUCH</p>
+                <h2 id="contact-title">Contact &amp; Social Links</h2>
+                <p class="drawer-lead">Open to opportunities and conversations about useful web applications.</p>
+                <ul class="contact-list">
+                    <li>
+                        <span>GitHub</span>
+                        <a class="contact-link" href="https://github.com/Kaif126" target="_blank" rel="noreferrer"
+                            aria-label="GitHub profile: Kaif126" title="Visit Mohd Kaif on GitHub">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.91 2.1 3.09 1.58.1-.71.39-1.2.71-1.48-2.47-.28-5.06-1.24-5.06-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
+                            </svg>
+                            <span>github.com/Kaif126<small>Open GitHub profile</small></span>
+                        </a>
+                    </li>
+                    <li>
+                        <span>LinkedIn</span>
+                        <a class="contact-link" href="https://www.linkedin.com/in/mohd-kaif-a210b1299/" target="_blank"
+                            rel="noreferrer" aria-label="LinkedIn profile" title="Visit LinkedIn">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.8H4.98V9.3h2.95v9.5ZM6.46 8a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.35 10.8h-2.94v-4.62c0-1.1-.02-2.51-1.53-2.51-1.53 0-1.77 1.2-1.77 2.43v4.7H9.63V9.3h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.54 1.96 3.54 4.51v5.21Z" />
+                            </svg>
+                            <span>linkedin.com/in/mohd-kaif-a210b1299/<small>Open LinkedIn profile</small></span>
+                        </a>
+                    </li>
+                    <li>
+                        <span>Email</span>
+                        <a class="contact-link" href="mailto:mdkaif8534@gmail.com"
+                            aria-label="Email Mohd Kaif at mdkaif8534@gmail.com" title="Send Mohd Kaif an email">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z" />
+                            </svg>
+                            <span>mdkaif8534@gmail.com<small>Compose email</small></span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </aside>
+</body>
+
+</html>
